@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Chronicle - Fantasy Newspaper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Header / Masthead -->
+        <header class="masthead">
+            <div class="masthead-content">
+                <h1 class="newspaper-title">THE CHRONICLE</h1>
+                <p class="newspaper-tagline">A Living Record of the Realm</p>
+                <div class="masthead-meta">
+                    <span class="world-date" id="world-date">Year 1000, Spring</span>
+                    <span class="tick-counter" id="tick-counter">Tick: 0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-section="politics">Politics</a></li>
+                <li><a href="#" class="nav-link" data-section="war">War</a></li>
+                <li><a href="#" class="nav-link" data-section="economy">Economy</a></li>
+                <li><a href="#" class="nav-link" data-section="disaster">Disasters</a></li>
+                <li><a href="#" class="nav-link" data-section="factions">Factions</a></li>
+                <li><a href="#" class="nav-link" data-section="archive">Archive</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Featured Article Section -->
+            <section class="featured-section" id="featured-section">
+                <div class="featured-article">
+                    <div class="featured-label">FEATURED</div>
+                    <h2 class="featured-headline" id="featured-headline">Loading...</h2>
+                    <p class="featured-byline" id="featured-byline">By The Chronicle</p>
+                    <p class="featured-excerpt" id="featured-excerpt">The realm awaits...</p>
+                    <a href="#" class="read-more" id="featured-link">Read Full Story →</a>
+                </div>
+            </section>
+
+            <!-- Three-Column Layout -->
+            <div class="article-grid">
+                <!-- Left Column: Breaking News -->
+                <section class="column column-left">
+                    <h3 class="column-header">BREAKING NEWS</h3>
+                    <div class="article-list" id="breaking-news">
+                        <div class="article-item loading">Loading articles...</div>
+                    </div>
+                </section>
+
+                <!-- Center Column: Politics & Intrigue -->
+                <section class="column column-center">
+                    <h3 class="column-header">POLITICS & INTRIGUE</h3>
+                    <div class="article-list" id="politics-articles">
+                        <div class="article-item loading">Loading articles...</div>
+                    </div>
+                </section>
+
+                <!-- Right Column: Markets & Economy -->
+                <section class="column column-right">
+                    <h3 class="column-header">MARKETS & ECONOMY</h3>
+                    <div class="article-list" id="economy-articles">
+                        <div class="article-item loading">Loading articles...</div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Factions Status Bar -->
+            <section class="factions-status">
+                <h3 class="section-header">FACTION STATUS</h3>
+                <div class="factions-grid" id="factions-grid">
+                    <div class="faction-card loading">Loading factions...</div>
+                </div>
+            </section>
+
+            <!-- World Events Timeline -->
+            <section class="events-timeline">
+                <h3 class="section-header">WORLD EVENTS</h3>
+                <div class="timeline" id="events-timeline">
+                    <div class="timeline-item loading">Loading events...</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">The Chronicle • A Living Record of the Realm</p>
+                <p class="footer-meta">Established in the Year of First Records • Serving Truth Across All Lands</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal for full article view -->
+    <div class="modal" id="article-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modal-title">Article Title</h2>
+                <p class="modal-meta">
+                    <span id="modal-author">By Author</span> • 
+                    <span id="modal-date">Date</span>
+                </p>
+                <div id="modal-content" class="modal-article-content">
+                    Article content here
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
